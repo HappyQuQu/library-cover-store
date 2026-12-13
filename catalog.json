@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "HappyQuQu/library-cover-store",
-  "generatedAt": "2026-12-12T22:24:57.519620Z",
+  "generatedAt": "2026-12-13T10:02:34.798141Z",
   "pendingCount": 0,
   "templates": [
     {
@@ -186,11 +186,11 @@
       },
       "previewUrl": "https://raw.githubusercontent.com/HappyQuQu/library-cover-store/d6abe311ff74db2f0c552820241a9a19922a2fd5/%E5%85%A8%E6%99%AF%E5%A4%9C%E8%88%AA/preview.jpg",
       "packageUrl": "https://github.com/HappyQuQu/library-cover-store/releases/download/store-00001/c1a20d16a2af6b269d69d2f08894b20869d400d36d0c79fc1e3f5542c74a6eaf--0f3d6357c156dd76b12e8d68d0a4c5c13765f87ac79ee7eeea5c4811e3c36116.zip",
-      "downloadCount": 37,
+      "downloadCount": 38,
       "downloadSources": [
         {
           "releaseId": 411414335,
-          "downloadCount": 37
+          "downloadCount": 38
         }
       ]
     },
@@ -2222,11 +2222,11 @@
       },
       "previewUrl": "https://raw.githubusercontent.com/HappyQuQu/library-cover-store/d6abe311ff74db2f0c552820241a9a19922a2fd5/%E8%83%B6%E7%89%87%E6%94%BE%E6%98%A0/preview.jpg",
       "packageUrl": "https://github.com/HappyQuQu/library-cover-store/releases/download/store-00001/cf43df73f728318c9820591fc9d93b69feb964c4105cf6f51ca4fb2c6423d261--af9cd7221a53ba22706a714b698f03ae473bb7d1d87caae18f157ccc6d3521ef.zip",
-      "downloadCount": 31,
+      "downloadCount": 32,
       "downloadSources": [
         {
           "releaseId": 411414335,
-          "downloadCount": 31
+          "downloadCount": 32
         }
       ]
     },
@@ -2527,11 +2527,11 @@
       },
       "previewUrl": "https://raw.githubusercontent.com/HappyQuQu/library-cover-store/d6abe311ff74db2f0c552820241a9a19922a2fd5/%E9%9C%93%E8%99%B9%E6%A9%B1%E7%AA%97/preview.jpg",
       "packageUrl": "https://github.com/HappyQuQu/library-cover-store/releases/download/store-00001/b0dac9ad87442c019357c28c8e11f4f3689b610d91fcc0d2d1c2c5d9db1de51a--b809703a13237cb5bcae0f6817615c1a3082e5cc917248db80a72b61669a6186.zip",
-      "downloadCount": 20,
+      "downloadCount": 21,
       "downloadSources": [
         {
           "releaseId": 411414335,
-          "downloadCount": 20
+          "downloadCount": 21
         }
       ]
     },
