@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "HappyQuQu/library-cover-store",
-  "generatedAt": "2026-12-19T19:09:08.605765Z",
+  "generatedAt": "2026-12-19T22:16:01.484155Z",
   "pendingCount": 0,
   "templates": [
     {
@@ -917,11 +917,11 @@
       },
       "previewUrl": "https://raw.githubusercontent.com/HappyQuQu/library-cover-store/d6abe311ff74db2f0c552820241a9a19922a2fd5/%E6%8B%B1%E9%97%A8%E5%B9%BF%E5%9C%BA/preview.jpg",
       "packageUrl": "https://github.com/HappyQuQu/library-cover-store/releases/download/store-00001/084d140bb43c74e1c45fbe6312af27460af5c401797c5adf4b66c73998c8da24--c7ec5b6c09af89ccd83204e812f8e73a373338eabfcff963920d1ff71f0af62d.zip",
-      "downloadCount": 17,
+      "downloadCount": 18,
       "downloadSources": [
         {
           "releaseId": 411414335,
-          "downloadCount": 17
+          "downloadCount": 18
         }
       ]
     },
@@ -2185,11 +2185,11 @@
       },
       "previewUrl": "https://raw.githubusercontent.com/HappyQuQu/library-cover-store/d6abe311ff74db2f0c552820241a9a19922a2fd5/%E8%83%B6%E5%9B%8A%E8%A7%86%E7%AA%97/preview.jpg",
       "packageUrl": "https://github.com/HappyQuQu/library-cover-store/releases/download/store-00001/7d7f7921b259332880bbd512c448199365b27295d0561fc88a92239da18f3f72--ba78b69fab9e6db5263ed8e5354fb897d97e112bfefcd43f4dcdad2296c9c103.zip",
-      "downloadCount": 18,
+      "downloadCount": 19,
       "downloadSources": [
         {
           "releaseId": 411414335,
-          "downloadCount": 18
+          "downloadCount": 19
         }
       ]
     },
@@ -2412,11 +2412,11 @@
       },
       "previewUrl": "https://raw.githubusercontent.com/HappyQuQu/library-cover-store/d6abe311ff74db2f0c552820241a9a19922a2fd5/%E9%93%B6%E5%B9%95%E6%8A%98%E9%A1%B5/preview.jpg",
       "packageUrl": "https://github.com/HappyQuQu/library-cover-store/releases/download/store-00001/d27269b8880726ae30d26b10e26836c4bd6b91ab321a5c73f3470898fe486288--184d31c2aadfb1b33c8d4b21f432546503a576e4c1fd8b3cdf94a47591ed81fb.zip",
-      "downloadCount": 17,
+      "downloadCount": 18,
       "downloadSources": [
         {
           "releaseId": 411414335,
-          "downloadCount": 17
+          "downloadCount": 18
         }
       ]
     },
@@ -2489,11 +2489,11 @@
       },
       "previewUrl": "https://raw.githubusercontent.com/HappyQuQu/library-cover-store/d6abe311ff74db2f0c552820241a9a19922a2fd5/%E9%95%9C%E5%A4%B4%E5%85%89%E5%9C%88/preview.jpg",
       "packageUrl": "https://github.com/HappyQuQu/library-cover-store/releases/download/store-00001/d6f3635e942f81b1bf3132ae3f1482a1252d45ccec3b0048a0c27f3b2ee42001--a4aebec674562e673eab5e6969820116ceba86ad4d39b11e8cb5eb71fe43d19c.zip",
-      "downloadCount": 11,
+      "downloadCount": 12,
       "downloadSources": [
         {
           "releaseId": 411414335,
-          "downloadCount": 11
+          "downloadCount": 12
         }
       ]
     },
